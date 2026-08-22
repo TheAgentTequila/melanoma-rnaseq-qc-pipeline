@@ -1,0 +1,12 @@
+metric,before_filtering,after_filtering,units
+total_reads,29714092,18439300,reads
+total_bases,1515419000,940142740,bases
+q20_bases,948329904,940142740,bases
+q20_rate,62.578739,100.000000,percent
+q30_bases,948329904,940142740,bases
+q30_rate,62.578739,100.000000,percent
+gc_content,47.590681,46.976060,percent
+mean_read_length_r1,51,50,bp
+mean_read_length_r2,51,50,bp
+duplication_rate,12.891666,12.891666,percent
+insert_size_peak,51,51,bp

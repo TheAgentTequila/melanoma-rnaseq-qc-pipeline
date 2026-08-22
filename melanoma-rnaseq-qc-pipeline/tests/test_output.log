@@ -1,0 +1,30 @@
+============================= test session starts ==============================
+platform linux -- Python 3.12.3, pytest-9.1.1, pluggy-1.6.0 -- /usr/bin/python3
+cachedir: .pytest_cache
+rootdir: /home/claude/repo/melanoma-rnaseq-qc-pipeline
+collecting ... collected 22 items
+
+tests/test_pipeline.py::test_required_files_exist[README.md] PASSED      [  4%]
+tests/test_pipeline.py::test_required_files_exist[LICENSE] PASSED        [  9%]
+tests/test_pipeline.py::test_required_files_exist[scripts/pipeline.sh] PASSED [ 13%]
+tests/test_pipeline.py::test_required_files_exist[scripts/generate_figures.py] PASSED [ 18%]
+tests/test_pipeline.py::test_required_files_exist[scripts/generate_diagrams.py] PASSED [ 22%]
+tests/test_pipeline.py::test_required_files_exist[results/multiqc_summary/qc_summary.csv] PASSED [ 27%]
+tests/test_pipeline.py::test_required_files_exist[results/multiqc_summary/filtering_result.csv] PASSED [ 31%]
+tests/test_pipeline.py::test_pipeline_script_is_executable PASSED        [ 36%]
+tests/test_pipeline.py::test_pipeline_script_syntax_is_valid PASSED      [ 40%]
+tests/test_pipeline.py::test_pipeline_script_checks_required_tools PASSED [ 45%]
+tests/test_pipeline.py::test_qc_summary_has_expected_metrics PASSED      [ 50%]
+tests/test_pipeline.py::test_reads_decrease_after_filtering PASSED       [ 54%]
+tests/test_pipeline.py::test_quality_rates_within_bounds PASSED          [ 59%]
+tests/test_pipeline.py::test_q20_rate_improves_or_holds_after_filtering PASSED [ 63%]
+tests/test_pipeline.py::test_filtering_breakdown_sums_to_100_percent PASSED [ 68%]
+tests/test_pipeline.py::test_filtering_breakdown_reads_sum_to_total_before_filtering PASSED [ 72%]
+tests/test_pipeline.py::test_base_composition_sums_to_roughly_100_percent PASSED [ 77%]
+tests/test_pipeline.py::test_generate_figures_script_runs PASSED         [ 81%]
+tests/test_pipeline.py::test_generate_diagrams_script_runs PASSED        [ 86%]
+tests/test_pipeline.py::test_synthetic_fastq_fixture_is_well_formed[sample_1.fastq] PASSED [ 90%]
+tests/test_pipeline.py::test_synthetic_fastq_fixture_is_well_formed[sample_2.fastq] PASSED [ 95%]
+tests/test_pipeline.py::test_synthetic_fastq_r1_r2_have_matching_read_counts PASSED [100%]
+
+============================== 22 passed in 2.26s ==============================

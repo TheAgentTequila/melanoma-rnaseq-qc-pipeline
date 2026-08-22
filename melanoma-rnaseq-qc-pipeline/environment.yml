@@ -1,0 +1,15 @@
+name: melanoma-rnaseq-qc
+channels:
+  - bioconda
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.11
+  - sra-tools>=2.11
+  - fastqc>=0.11
+  - fastp>=0.20
+  - multiqc>=1.13
+  - matplotlib
+  - numpy
+  - pytest
+  - pip
